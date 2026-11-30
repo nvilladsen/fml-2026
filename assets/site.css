@@ -445,3 +445,8 @@ hr {
 body { min-height: 100vh; display: flex; flex-direction: column; }
 main { width: 100%; }
 .foot { margin-top: auto; }
+
+.section-head::before,
+.section-head::after {
+  display: none;
+}
